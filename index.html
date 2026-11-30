@@ -359,6 +359,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .frames img, .frames video { flex: 1 1 100%; width: 100%; }
   .project.is-dense .frame-rows { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 0; }
   .project.is-dense .frames { display: contents; }
+  .ai-strip:not(.ai-more) .frames { flex-wrap: nowrap; gap: 4px; }
+  .ai-strip:not(.ai-more) .frames img { flex: var(--r) 1 0; width: 0; }
   .project.is-dense .frames img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: 0; }
   .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lines li { grid-template-columns: minmax(0, 1fr) auto; }
