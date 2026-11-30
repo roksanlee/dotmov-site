@@ -357,8 +357,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .figures { grid-template-columns: minmax(0, 1fr); }
   .frames { flex-wrap: wrap; }
   .frames img, .frames video { flex: 1 1 100%; width: 100%; }
-  .project.is-dense .frames { flex-wrap: nowrap; gap: 4px; }
-  .project.is-dense .frames img { flex: var(--r) 1 0; width: 0; }
+  .project.is-dense .frame-rows { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+  .project.is-dense .frames { display: contents; }
+  .project.is-dense .frames img { width: 100%; height: auto; }
   .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lines li { grid-template-columns: minmax(0, 1fr) auto; }
   .lines .k { grid-column: 1 / -1; }
